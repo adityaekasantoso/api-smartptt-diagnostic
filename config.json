@@ -1,0 +1,14 @@
+{
+  "host": "103.67.79.135",
+  "port": 8888,
+  "endpoint_path": "/RS",
+  "login": "Administrator",
+  "password_hash": "lCf+c21Tf4If7SErSucBzg==",
+  "operator_name": "Administrator",
+  "client_name": "PythonMonitor",
+  "location": "{UNKNOWN_LOCATION}",
+  "client_type": "Desktop",
+  "version": "9.16.103.490 Enterprise",
+  "api_key": "HG1i63qjMB6iVZuN1IHd8VcL2rGiabW+PHB/pCjKWf5qJYDUMqpFW78zLr4EbSBdWIdZkXH8Z2VqbJ8QjQeOcCuX/ftycoIn8+Pk4JpkpXrFtO1+fIILXX2vyAwOPbHeySJSO3MfWySlNzYZsBtYKTaoGAFiCEhiV7dtpyQG99t1qpP61pF1MINH5GlhkCW/6yirnAsPgb55CSQ2TntqM9qYEOw6DLN5pIWl9mwj01EqrX7rcjnbEn231m/a23af05K+A3ihTYiGXfTeqJLh915H+/x4DSXwX3pSJroCislu2t0KNgVh4PodSwjJbAb1xwAEuD4RhXDQXrYjfH1PiQoWZe6fVgNi0UPlxzivbNLVMrWiJmYlWlSY1c1k3BURsoQ5D+VEpybrdxHiWls+gj5dn0qZWTNkn9jWA50eW2plJNRTx1eDrRwuKqExLflTttAMCsXlaGiHq7ka+72rvUWZFEsMUjur038G3CywQb/cLeP6AUHTpWPy+Km4dP2q2Bs75t3nL3H+fEIYG62c7rZWyUeIwq6aBKg3kh657WjzFJ1rTb5YQsYYFw9NVts9RYUWvH1cD+O3eTElp6EUrkhxdrsgJFayy8RR4RHGe+7FZtzL3HfJLaQTWP/An2qovILUq6uuOA4tZD65soN1qbnBYvLfN3s7q0PxSzLrpY49rLxRSCVgm50rCKgz786jdzhKWxVhVSRSNy+7yCqKgrYlkfmpGskOe9MB4rXrBUo8GN4BR42df3tLPvqzGH89h2jpkhs/4qOp2HOnJWmi01kmGodjYr6NxOk88ekR4sgRMpQfkk335SgVLYQm4PG50HyeIy5zAgzKB7LXRy7ldIymBSM4EBUMbF+s2lG2ex22moqTfk1fgUmcnZ7ksKWiOz84/2aP4FrqKc+KkpiOBJsZes/Nkz5K5MpKAMwLmQsslOywS7CpRWR5x/EeF1KuZK5QoVt1YHJrveb45JDPlXHxHu/coxKK60kryE+rJQuZLxxwma02/MNas2gQVwxd7yh5Eiv9GBY+NwYn/q1CNLmc9JDq6Qckp/2I+BEcUxyLYlJB9mSs7kAxRT+zppYG44YgiIeltwNl5VTo/Ra+kLY8AycD8Kd/9m5gk/IXe2F4ZTtyAn4LVCiEVa7tl6jvm53jcYllcHtEYig8/P+bxFaWArcq6x+EUxvO9aPcIDIh4tytnWTYX/0MBdRGshuNUW+arrBLahHrWbn8vHXxjAsqi2NeggLyWxfDmdRdQp6yPSc21Ly1w9/LZB2AWmjLEkl/2WdPT8xEwqM1CmoZNj7mHPDhDdH3Kb6L1wlwGG9DgJ2WiKXjPUmrLa5IAq4Sw4KzLhnNxz2O90asUW0QS88Zv8/LZRxDZTkrSsFqyTXoIpQQyMu+jcU3Yr6+yjyj8AIWmjAe/0XYvImVT50XyZZ+VSwS3fn4PbvXJq6hDfUxbROtWQKFyznEUoxgkASLlvCefVB1m8V+PJ/PLMr6IfdbROzYNuS63vsoJp1GkKJiFJBUYDIgrDfP7xZL0NGjWsD+F09+YiTxhBOymy8oXQJw9yPe19/4eoAJvWTFvlneeDItIeFdvouPXYNTro6U",
+  "default_device_id": "dms:2@peers.1"
+}
